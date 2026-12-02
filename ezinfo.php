@@ -13,7 +13,7 @@ class ezcontentstagingModuleInfo
     function info()
     {
         return array( 'Name' => "eZ Publish Content Staging extension",
-                      'Version' => "1.2.1",
+                      'Version' => "1.2.2",
                       'Copyright' => "Copyright (C) 1999 - 2024 7x. 2011 - 2013 eZ Systems AS. All rights reserved.",
                       'License' => "GNU General Public License v2.0 or later"
                      );
